@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    android:backgroundTint="#FAFAF4"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="12dp"
+    android:id="@+id/hikeCard">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Hike Name -->
+        <TextView
+            android:id="@+id/txtHikeName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Hike Name"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Location -->
+        <TextView
+            android:id="@+id/txtLocation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Location: London Park"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/txtHikeName"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Date -->
+        <TextView
+            android:id="@+id/txtDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Date: 2025-01-01"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/txtLocation"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Difficulty -->
+        <TextView
+            android:id="@+id/txtDifficulty"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Difficulty: Moderate"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/txtDate"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Weather -->
+        <TextView
+            android:id="@+id/txtWeather"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Weather: Sunny"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/txtDifficulty"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Parking -->
+        <TextView
+            android:id="@+id/txtParking"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Parking: Yes"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/txtWeather"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Length & Duration -->
+        <TextView
+            android:id="@+id/txtLengthDuration"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Length: 8 km • Duration: 3 hours"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/txtParking"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- DESCRIPTION (NEW) -->
+        <TextView
+            android:id="@+id/txtDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Description: A beautiful trail..."
+            android:textColor="#555555"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/txtLengthDuration"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- CTA Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnViewDetails"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:text="View Hike Details"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:backgroundTint="#30D158"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/txtDescription"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainAddObs"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1C1C1E"
+    android:padding="20dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/txtTitleAddObs"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Add Observation"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:paddingBottom="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- DATE LABEL -->
+    <TextView
+        android:id="@+id/labelDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/txtTitleAddObs"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- DATE INPUT -->
+    <EditText
+        android:id="@+id/inputObsDate"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:background="#FFFFFF"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:focusable="false"
+        android:clickable="true"
+        android:textColor="#000000"
+        android:textColorHint="#8E8E93"
+        android:hint="Select date and time"
+        app:layout_constraintTop_toBottomOf="@id/labelDate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- COMMENT LABEL -->
+    <TextView
+        android:id="@+id/labelComment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Observation Comment"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/inputObsDate"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- COMMENT INPUT -->
+    <EditText
+        android:id="@+id/inputObsComment"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#8E8E93"
+        android:gravity="top|start"
+        android:inputType="textMultiLine"
+        android:hint="Enter your observation"
+        app:layout_constraintTop_toBottomOf="@id/labelComment"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- SAVE BUTTON -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaveObservation"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Save Observation"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:backgroundTint="#30D158"
+        app:cornerRadius="16dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/btnCancelObservation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- CANCEL BUTTON -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCancelObservation"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Cancel"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:backgroundTint="#E53935"
+        app:cornerRadius="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

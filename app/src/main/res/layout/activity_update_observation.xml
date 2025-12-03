@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainAddObs"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1C1C1E"
+    android:padding="20dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/txtTitleAddObs"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Update Observation"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- DATE INPUT -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layoutObsDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:boxBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/txtTitleAddObs"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputObsDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date"
+            android:focusable="false"
+            android:clickable="true"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <!-- COMMENT INPUT -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layoutObsComment"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:boxBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/layoutObsDate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputObsComment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Observation comment"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:maxLines="5"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <!-- UPDATE BUTTON -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnUpdateObservation"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Update Observation"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:backgroundTint="#30D158"
+        app:cornerRadius="16dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/btnCancelObservation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- CANCEL BUTTON (RED) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCancelObservation"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Cancel"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:backgroundTint="#E53935"
+        app:cornerRadius="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
